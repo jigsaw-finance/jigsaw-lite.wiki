@@ -1,3 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/twitter/follow/jigsawdefi" alt="X (formerly Twitter) Follow"> | <a href="https://www.jigsaw.finance">Jigsaw.finance</a>
+
+<a href="https://x.com/jigsawdefi">Twitter</a> | <a href="https://www.jigsaw.finance">Website</a>
+
 </p>
