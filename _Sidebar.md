@@ -1,6 +1,4 @@
-# [Home](https://github.com/jigsaw-finance/jigsaw-lite/wiki/Home)
-
-# [Docs](https://github.com/jigsaw-finance/jigsaw-lite/wiki/Docs)
+# [[Smart Contract Documentation]]
 
 - ### [Holding](https://github.com/jigsaw-finance/jigsaw-lite/wiki/Holding)
 
