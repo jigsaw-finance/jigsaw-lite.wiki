@@ -2,9 +2,6 @@
 
 [Git Source](https://github.com/jigsaw-finance/jigsaw-lite/blob/d950f9a2ed4deba267f52487b6422c2c6422b2a6/src/HoldingManager.sol)
 
-**Inherits:**
-[IHoldingManager](/src/interfaces/IHoldingManager.sol/interface.IHoldingManager.md), ReentrancyGuard, AccessControlDefaultAdminRules
-
 **Author:**
 Hovooo (@hovooo)
 

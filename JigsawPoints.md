@@ -2,9 +2,6 @@
 
 [Git Source](https://github.com/jigsaw-finance/jigsaw-lite/blob/d950f9a2ed4deba267f52487b6422c2c6422b2a6/src/JigsawPoints.sol)
 
-**Inherits:**
-ERC20, ERC20Burnable, AccessControlDefaultAdminRules, ERC20Permit
-
 **Author:**
 Hovooo (@hovooo)
 
