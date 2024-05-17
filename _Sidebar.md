@@ -1,13 +1,13 @@
-# [Home](https://github.com/groksmith/jigsaw-lite/wiki/Home)
+# [Home](https://github.com/jigsaw-finance/jigsaw-lite/wiki/Home)
 
 # Docs
 
-## [Holding](https://github.com/groksmith/jigsaw-lite/wiki/Holding)
+## [Holding](https://github.com/jigsaw-finance/jigsaw-lite/wiki/Holding)
 
-## [HoldingManager](https://github.com/groksmith/jigsaw-lite/wiki/HoldingManager)
+## [HoldingManager](https://github.com/jigsaw-finance/jigsaw-lite/wiki/HoldingManager)
 
-## [JigsawPoints](https://github.com/groksmith/jigsaw-lite/wiki/JigsawPoints)
+## [JigsawPoints](https://github.com/jigsaw-finance/jigsaw-lite/wiki/JigsawPoints)
 
-## [Staker](https://github.com/groksmith/jigsaw-lite/wiki/Staker)
+## [Staker](https://github.com/jigsaw-finance/jigsaw-lite/wiki/Staker)
 
-## [StakingManager](https://github.com/groksmith/jigsaw-lite/wiki/Staking-Manager)
+## [StakingManager](https://github.com/jigsaw-finance/jigsaw-lite/wiki/Staking-Manager)
