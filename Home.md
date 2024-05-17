@@ -17,5 +17,4 @@ For comprehensive details and specifications regarding each Smart Contract utili
 For additional assistance or inquiries, please feel free to [contact our support team] (mailto:support@jigsaw.finance) using this email address.
 
 <p align="center">
-<a href="https://documenter.getpostman.com/view/1898229/SzmfXwi4?version=latest">Postman API Documentation</a>
 </p>
