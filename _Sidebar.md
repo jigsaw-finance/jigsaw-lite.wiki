@@ -1,6 +1,6 @@
-# [[Smart Contract Documentation]]
+# [[Documentation]]
 
-- ### [Holding](https://github.com/jigsaw-finance/jigsaw-lite/wiki/Holding)
+[[Holding]]
 
 - ### [HoldingManager](https://github.com/jigsaw-finance/jigsaw-lite/wiki/HoldingManager)
 
