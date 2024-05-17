@@ -14,7 +14,7 @@ For comprehensive details and specifications regarding each Smart Contract utili
 
 [[StakingManager]]
 
-For additional assistance or inquiries, please feel free to [contact our support team] (mailto:support@jigsaw.finance) using this email address.
+For additional assistance or inquiries, please feel free to [contact our support team](mailto:support@jigsaw.finance) using this email address.
 
 <p align="center">
 </p>
