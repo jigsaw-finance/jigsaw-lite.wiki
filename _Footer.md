@@ -1,3 +1,3 @@
 <p align="center">
-
-![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/jigsawdefi)
+  <img src="https://img.shields.io/twitter/follow/jigsawdefi" alt="X (formerly Twitter) Follow">
+</p>
